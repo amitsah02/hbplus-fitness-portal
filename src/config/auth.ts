@@ -8,7 +8,7 @@
  * Local testing (.env):   EXPO_PUBLIC_ALLOWED_EMAIL_DOMAIN=@rungta.org
  * Submission / Netlify:   EXPO_PUBLIC_ALLOWED_EMAIL_DOMAIN=@hbplus.fit
  */
-const PRODUCTION_DOMAIN = '@hbplus.fit';
+const PRODUCTION_DOMAIN = '@gmail.com';
 
 function normalizeDomain(value?: string): string {
   const trimmed = (value ?? '').trim().toLowerCase();
